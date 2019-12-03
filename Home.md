@@ -15,5 +15,6 @@ Several variants of this function are possible. *DMC_asymmetric.m* computes a co
 
 ![sdf](https://github.com/M-Lin-DM/Data-Manifold-Convolution/blob/master/conv_with_Npoints.PNG)
 ![sdf](https://github.com/M-Lin-DM/Data-Manifold-Convolution/blob/master/convolved%20data%20DMC_symmetric.png)
+Yellow indicates higher values of the convolution. There is a small sharp peak at the center of each N. It's typical, even in ordinary image convolution, for this sharp peak to happen when a near perfect overlap is found.
 ![sdf](https://github.com/M-Lin-DM/Data-Manifold-Convolution/blob/master/convolved%20data%20DMC_symmetric%20no%20overlay.png)
 
